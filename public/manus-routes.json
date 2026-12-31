@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "phetch — swap USDT for any crypto" },
+    { "path": "/order/:id", "title": "Order status" },
+    { "path": "/terms", "title": "Terms of Use" },
+    { "path": "/privacy", "title": "Privacy Policy" },
+    { "path": "/compliance", "title": "Compliance Policy" }
+  ]
+}

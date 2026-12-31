@@ -1,0 +1,3 @@
+# Coin logos
+
+Sources: [spothq/cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0), [0xa3k5/web3icons](https://github.com/0xa3k5/web3icons) (MIT; Arbitrum mark), the official TON media assets at https://ton.org/media (Gram circular badge, shipped as `gram.svg` after the June 2026 Toncoin rename), the official Pirate Chain media kit [PirateNetwork/mediakit](https://github.com/PirateNetwork/mediakit), and [firoorg/firologo](https://github.com/firoorg/firologo) (Firo symbol), and [spothq/cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) for Dash (dash.svg). PNGs are rendered from the SVGs at 256px. `svg/<symbol>.svg` is used in the UI with `png/<symbol>.png` as fallback. Logos remain trademarks of their respective owners.
